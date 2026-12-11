@@ -1,0 +1,353 @@
+{
+  "singles": [
+    {
+      "id": "s-sample-01",
+      "free": true,
+      "title": {
+        "en": "Sample 1",
+        "vi": "Đề mẫu 1"
+      }
+    },
+    {
+      "id": "s-sample-02",
+      "free": true,
+      "title": {
+        "en": "Sample 2",
+        "vi": "Đề mẫu 2"
+      }
+    },
+    {
+      "id": "s-sample-03",
+      "free": true,
+      "title": {
+        "en": "Sample 3",
+        "vi": "Đề mẫu 3"
+      }
+    },
+    {
+      "id": "s-sample-04",
+      "free": true,
+      "title": {
+        "en": "Sample 4",
+        "vi": "Đề mẫu 4"
+      }
+    },
+    {
+      "id": "s-sample-05",
+      "free": true,
+      "title": {
+        "en": "Sample 5",
+        "vi": "Đề mẫu 5"
+      }
+    },
+    {
+      "id": "s-sample-06",
+      "free": true,
+      "title": {
+        "en": "Sample 6",
+        "vi": "Đề mẫu 6"
+      }
+    },
+    {
+      "id": "s-sample-07",
+      "free": true,
+      "title": {
+        "en": "Sample 7",
+        "vi": "Đề mẫu 7"
+      }
+    },
+    {
+      "id": "s-sample-08",
+      "free": true,
+      "title": {
+        "en": "Sample 8",
+        "vi": "Đề mẫu 8"
+      }
+    },
+    {
+      "id": "s-sample-09",
+      "free": true,
+      "title": {
+        "en": "Sample 9",
+        "vi": "Đề mẫu 9"
+      }
+    },
+    {
+      "id": "s-sample-10",
+      "free": true,
+      "title": {
+        "en": "Sample 10",
+        "vi": "Đề mẫu 10"
+      }
+    },
+    {
+      "id": "s-sample-11",
+      "free": true,
+      "title": {
+        "en": "Sample 11",
+        "vi": "Đề mẫu 11"
+      }
+    },
+    {
+      "id": "s-sample-12",
+      "free": true,
+      "title": {
+        "en": "Sample 12",
+        "vi": "Đề mẫu 12"
+      }
+    },
+    {
+      "id": "s-sample-13",
+      "free": true,
+      "title": {
+        "en": "Sample 13",
+        "vi": "Đề mẫu 13"
+      }
+    },
+    {
+      "id": "s-sample-14",
+      "free": true,
+      "title": {
+        "en": "Sample 14",
+        "vi": "Đề mẫu 14"
+      }
+    },
+    {
+      "id": "s-sample-15",
+      "free": true,
+      "title": {
+        "en": "Sample 15",
+        "vi": "Đề mẫu 15"
+      }
+    },
+    {
+      "id": "s-sample-16",
+      "free": true,
+      "title": {
+        "en": "Sample 16",
+        "vi": "Đề mẫu 16"
+      }
+    },
+    {
+      "id": "s-sample-17",
+      "free": true,
+      "title": {
+        "en": "Sample 17",
+        "vi": "Đề mẫu 17"
+      }
+    },
+    {
+      "id": "s-sample-18",
+      "free": true,
+      "title": {
+        "en": "Sample 18",
+        "vi": "Đề mẫu 18"
+      }
+    },
+    {
+      "id": "s-sample-19",
+      "free": true,
+      "title": {
+        "en": "Sample 19",
+        "vi": "Đề mẫu 19"
+      }
+    },
+    {
+      "id": "s-sample-20",
+      "free": true,
+      "title": {
+        "en": "Sample 20",
+        "vi": "Đề mẫu 20"
+      }
+    },
+    {
+      "id": "s-sample-21",
+      "free": true,
+      "title": {
+        "en": "Sample 21",
+        "vi": "Đề mẫu 21"
+      }
+    },
+    {
+      "id": "s-sample-22",
+      "free": true,
+      "title": {
+        "en": "Sample 22",
+        "vi": "Đề mẫu 22"
+      }
+    },
+    {
+      "id": "s-sample-23",
+      "free": true,
+      "title": {
+        "en": "Sample 23",
+        "vi": "Đề mẫu 23"
+      }
+    },
+    {
+      "id": "s-sample-24",
+      "free": true,
+      "title": {
+        "en": "Sample 24",
+        "vi": "Đề mẫu 24"
+      }
+    },
+    {
+      "id": "s-sample-25",
+      "free": true,
+      "title": {
+        "en": "Sample 25",
+        "vi": "Đề mẫu 25"
+      }
+    },
+    {
+      "id": "s-sample-26",
+      "free": true,
+      "title": {
+        "en": "Sample 26",
+        "vi": "Đề mẫu 26"
+      }
+    },
+    {
+      "id": "s-sample-27",
+      "free": true,
+      "title": {
+        "en": "Sample 27",
+        "vi": "Đề mẫu 27"
+      }
+    },
+    {
+      "id": "s-sample-28",
+      "free": true,
+      "title": {
+        "en": "Sample 28",
+        "vi": "Đề mẫu 28"
+      }
+    },
+    {
+      "id": "s-sample-29",
+      "free": true,
+      "title": {
+        "en": "Sample 29",
+        "vi": "Đề mẫu 29"
+      }
+    },
+    {
+      "id": "s-sample-30",
+      "free": true,
+      "title": {
+        "en": "Sample 30",
+        "vi": "Đề mẫu 30"
+      }
+    },
+    {
+      "id": "s-sample-31",
+      "free": false,
+      "title": {
+        "en": "Sample 31",
+        "vi": "Đề mẫu 31"
+      }
+    },
+    {
+      "id": "s-sample-32",
+      "free": false,
+      "title": {
+        "en": "Sample 32",
+        "vi": "Đề mẫu 32"
+      }
+    },
+    {
+      "id": "s-sample-33",
+      "free": false,
+      "title": {
+        "en": "Sample 33",
+        "vi": "Đề mẫu 33"
+      }
+    },
+    {
+      "id": "s-sample-34",
+      "free": false,
+      "title": {
+        "en": "Sample 34",
+        "vi": "Đề mẫu 34"
+      }
+    },
+    {
+      "id": "s-sample-35",
+      "free": false,
+      "title": {
+        "en": "Sample 35",
+        "vi": "Đề mẫu 35"
+      }
+    },
+    {
+      "id": "s-sample-36",
+      "free": false,
+      "title": {
+        "en": "Sample 36",
+        "vi": "Đề mẫu 36"
+      }
+    },
+    {
+      "id": "s-sample-37",
+      "free": false,
+      "title": {
+        "en": "Sample 37",
+        "vi": "Đề mẫu 37"
+      }
+    },
+    {
+      "id": "s-sample-38",
+      "free": false,
+      "title": {
+        "en": "Sample 38",
+        "vi": "Đề mẫu 38"
+      }
+    },
+    {
+      "id": "s-sample-39",
+      "free": false,
+      "title": {
+        "en": "Sample 39",
+        "vi": "Đề mẫu 39"
+      }
+    },
+    {
+      "id": "s-sample-40",
+      "free": false,
+      "title": {
+        "en": "Sample 40",
+        "vi": "Đề mẫu 40"
+      }
+    }
+  ],
+  "mosaics": [
+    {
+      "id": "m-sample-vn",
+      "free": true,
+      "theme": "vietnam",
+      "title": {
+        "en": "Sample Vietnam",
+        "vi": "Tranh mẫu Việt Nam"
+      }
+    },
+    {
+      "id": "m-sample-world",
+      "free": true,
+      "theme": "world",
+      "title": {
+        "en": "Sample world",
+        "vi": "Tranh mẫu thế giới"
+      }
+    },
+    {
+      "id": "m-sample-pro",
+      "free": false,
+      "theme": "vietnam",
+      "title": {
+        "en": "Sample Pro",
+        "vi": "Tranh mẫu Pro"
+      }
+    }
+  ]
+}
