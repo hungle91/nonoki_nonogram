@@ -53,3 +53,17 @@ Key invariants:
 - UI imports `package:material_ui/material_ui.dart`, not `package:flutter/material.dart`. Localization delegates come from it too (the generated list misses vi for Material widgets).
 - Strings go in `lib/l10n/app_en.arb` and `app_vi.arb`; access via `context.l10n`. Puzzle titles come from the catalog, not ARB. Generated `app_localizations*.dart` files are committed and excluded from analysis.
 - Pending setup (Firebase config files, store product, real art, device checks) is listed in `README.md` under "Not done yet".
+
+## Agent skills
+
+### Issue tracker
+
+Issues live in GitHub Issues (`hungle91/nonoki_nonogram`, via `gh`). See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five-label vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one `GLOSSARY.md` + `docs/adr/` at the repo root. See `docs/agents/domain.md`.
